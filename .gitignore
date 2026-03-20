@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.venv/
+.vscode/
+output/
+.DS_Store
+*.pyc
+uv.lock
